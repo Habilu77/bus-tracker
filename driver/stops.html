@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>School Bus Tracker - Stops</title>
+  <link rel="stylesheet" href="stops.css">
+</head>
+<body>
+  <div class="app">
+
+    <header class="top">
+      <h1>Stops</h1>
+      <p>Bus 14 • North Route</p>
+    </header>
+
+    <section class="summary">
+      <div class="summary-row">
+        <span>Boarded</span>
+        <strong id="summaryText">0 / 0</strong>
+      </div>
+      <div class="bar">
+        <div class="bar-fill" id="barFill"></div>
+      </div>
+    </section>
+
+    <main class="list" id="stopList"></main>
+
+    <nav class="tab-bar">
+      <a href="trip.html" class="tab">
+        <span class="tab-icon">🚌</span>
+        <span>Trip</span>
+      </a>
+      <a href="stops.html" class="tab active">
+        <span class="tab-icon">📍</span>
+        <span>Stops</span>
+      </a>
+      <a href="../settings/settings.html" class="tab">
+        <span class="tab-icon">⚙</span>
+        <span>Settings</span>
+      </a>
+    </nav>
+
+  </div>
+  <script src="stops.js"></script>
+</body>
+</html>
