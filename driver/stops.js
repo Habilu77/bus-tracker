@@ -22,3 +22,24 @@ const stops = [
     students: []
   }
 ];
+
+const summaryText = document.getElementById("summaryText");
+const barFill = document.getElementById("barFill");
+const stopList = document.getElementById("stopList");
+
+function updateSummary() {
+  let total = 0;
+  let boarded = 0;
+
+  stops.forEach(function (s) {
+    s.students.forEach(function (st) {
+      total = total + 1;
+      if (st.boarded) {
+        boarded = boarded + 1;
+      }
+    });
+  });
+
+  summaryText.textContent = boarded + " / " + total;
+  barFill.style.width = (total ? boarded / total * 100 : 0) + "%";
+}
