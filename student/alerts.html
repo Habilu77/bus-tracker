@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>School Bus Tracker - Alerts</title>
+  <link rel="stylesheet" href="alerts.css">
+</head>
+<body>
+  <div class="app">
+
+    <header class="top">
+      <div>
+        <h1>Alerts</h1>
+        <p>Bus 14 · Morning Route</p>
+      </div>
+      <button class="refresh" id="refreshBtn" aria-label="Refresh">⟳</button>
+    </header>
+
+    <div class="actions">
+      <button class="pill" id="showBtn">Show Alerts</button>
+      <button class="pill" id="clearBtn">Clear All</button>
+    </div>
+
+    <main class="list" id="alertList"></main>
+    <p class="empty" id="emptyMsg">No alerts right now.</p>
+
+    <nav class="tab-bar">
+      <a href="home.html" class="tab">
+        <span class="tab-icon">🗺</span>
+        <span>Map</span>
+      </a>
+      <a href="alerts.html" class="tab active">
+        <span class="tab-icon">🔔</span>
+        <span>Alerts</span>
+      </a>
+      <a href="../settings/settings.html" class="tab">
+        <span class="tab-icon">⚙</span>
+        <span>Settings</span>
+      </a>
+    </nav>
+
+  </div>
+  <script src="alerts.js"></script>
+</body>
+</html>
